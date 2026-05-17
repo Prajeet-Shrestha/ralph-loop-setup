@@ -32,6 +32,7 @@ Skills come from [mattpocock/skills](https://github.com/mattpocock/skills) and a
 | `tdd` | Red-green-refactor loop for implementation |
 | `to-issues` | Break a plan or PRD into issue files |
 | `grill-with-docs` | Ground decisions in documentation |
+| `plan-reviewer` | Pressure-test an implementation plan against the codebase, flag gaps, and produce an improved version |
 
 ## Usage
 
